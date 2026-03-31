@@ -1,0 +1,22 @@
+work_order_id,work_order_date,work_order_type,component_id,equipment_id,equipment_type,failure_type,failure_description,quantity_used,downtime_hours,labor_hours,labor_cost,part_cost,total_cost,technician_id,status,flight_hours_at_failure
+WO000001,2024-03-12,Emergency,COMP00003,EQ0007,Fixed Wing B,Wear,Wear detected on Avionics Component 3,1,15.8,42.2,6051.85,40925.67,46977.52,TECH001,Completed,2718.0
+WO000002,2024-03-21,Corrective,COMP00003,EQ0009,Helicopter C,Wear,Wear detected on Avionics Component 3,1,12.9,18.2,2446.73,40925.67,43372.4,TECH026,Completed,12679.0
+WO000003,2024-03-20,Emergency,COMP00003,EQ0004,Fixed Wing A,Corrosion,Corrosion detected on Avionics Component 3,1,44.9,67.1,7942.91,40925.67,48868.58,TECH006,Completed,16320.0
+WO000004,2024-04-01,Preventive,COMP00003,EQ0009,Helicopter C,Scheduled Replacement,Scheduled Replacement detected on Avionics Component 3,1,2.9,5.3,430.62,40925.67,41356.29,TECH040,Completed,12908.0
+WO000005,2024-01-01,Preventive,COMP00010,EQ0002,Helicopter B,Electrical Failure,Electrical Failure detected on Rotor System Component 10,1,2.4,6.1,665.74,18500.25,19165.99,TECH002,Completed,9593.0
+WO000006,2024-01-17,Preventive,COMP00010,EQ0010,Helicopter A,Scheduled Replacement,Scheduled Replacement detected on Rotor System Component 10,1,4.2,6.5,805.85,18500.25,19306.1,TECH033,Completed,13497.0
+WO000007,2024-03-18,Preventive,COMP00010,EQ0004,Fixed Wing A,Fatigue,Fatigue detected on Rotor System Component 10,1,3.1,7.1,657.55,18500.25,19157.8,TECH034,Completed,17713.0
+WO000008,2024-03-24,Corrective,COMP00010,EQ0010,Helicopter A,Vibration Damage,Vibration Damage detected on Rotor System Component 10,1,5.0,7.1,547.85,18500.25,19048.1,TECH019,Completed,14330.0
+WO000009,2024-04-18,Corrective,COMP00010,EQ0009,Helicopter C,Electrical Failure,Electrical Failure detected on Rotor System Component 10,1,14.0,23.6,3141.16,18500.25,21641.41,TECH009,Completed,12818.0
+WO000010,2024-01-12,Preventive,COMP00013,EQ0005,Fixed Wing A,Overheating,Overheating detected on Hydraulic Component 13,1,4.6,4.8,452.52,14798.82,15251.34,TECH040,Completed,12417.0
+WO000011,2024-05-25,Corrective,COMP00014,EQ0010,Helicopter A,Wear,Wear detected on Pneumatic Component 14,1,4.2,11.9,1000.83,2097.37,3098.2,TECH036,Completed,14203.0
+WO000012,2024-01-02,Corrective,COMP00015,EQ0009,Helicopter C,Contamination,Contamination detected on Fuel System Component 15,1,14.8,40.7,4872.24,2049.54,6921.78,TECH012,Completed,13086.0
+WO000013,2024-05-21,Preventive,COMP00015,EQ0009,Helicopter C,Contamination,Contamination detected on Fuel System Component 15,1,2.5,5.5,514.52,2049.54,2564.06,TECH021,Completed,13363.0
+WO000014,2024-01-11,Preventive,COMP00020,EQ0009,Helicopter C,Vibration Damage,Vibration Damage detected on Rotor System Component 20,1,3.3,3.5,330.85,15688.37,16019.22,TECH035,Completed,13369.0
+WO000015,2024-01-17,Preventive,COMP00020,EQ0007,Fixed Wing B,Fatigue,Fatigue detected on Rotor System Component 20,1,4.6,6.9,938.7,15688.37,16627.07,TECH037,Completed,2685.0
+WO000016,2024-01-19,Emergency,COMP00020,EQ0009,Helicopter C,Wear,Wear detected on Rotor System Component 20,1,28.1,38.4,4445.82,15688.37,20134.19,TECH024,Completed,13256.0
+WO000017,2024-03-21,Emergency,COMP00020,EQ0003,Fixed Wing B,Wear,Wear detected on Rotor System Component 20,1,46.0,49.6,6346.31,15688.37,22034.68,TECH007,Completed,23664.0
+WO000018,2024-04-26,Emergency,COMP00020,EQ0008,Fixed Wing B,Vibration Damage,Vibration Damage detected on Rotor System Component 20,1,46.0,89.6,12515.05,15688.37,28203.42,TECH039,Completed,2009.0
+WO000019,2024-05-27,Preventive,COMP00020,EQ0009,Helicopter C,Overheating,Overheating detected on Rotor System Component 20,1,4.6,8.4,991.2,15688.37,16679.57,TECH049,Completed,12957.0
+WO000020,2024-05-22,Emergency,COMP00020,EQ0003,Fixed Wing B,Fatigue,Fatigue detected on Rotor System Component 20,1,12.0,16.5,1708.82,15688.37,17397.19,TECH032,Completed,23190.0
+WO000021,2024-05-07,Corrective,COMP00020,EQ0002,Helicopter B,Mechanical Failure,Mechanical Failure detected on Rotor System Component 20,1,9.1,22.4,2082.61,15688.37,17770.98,TECH003,Completed,9525.0

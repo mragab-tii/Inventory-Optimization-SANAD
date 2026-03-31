@@ -1,0 +1,11 @@
+equipment_id,equipment_type,tail_number,age_years,total_flight_hours,annual_flight_hours,maintenance_score,location,status
+EQ0001,Helicopter A,N833BA,0.9,807.0,838.0,0.986,Base A,Operational
+EQ0002,Helicopter B,N798ED,11.3,10061.0,1075.0,0.519,Base C,Operational
+EQ0003,Fixed Wing B,N897DC,13.2,23666.0,1560.0,0.617,Base B,Operational
+EQ0004,Fixed Wing A,N476BB,18.1,18065.0,1182.0,0.598,Base C,Operational
+EQ0005,Fixed Wing A,N918GA,15.8,12803.0,808.0,0.464,Base B,Operational
+EQ0006,Fixed Wing B,N212AB,3.1,4804.0,1423.0,0.88,Base B,Standby
+EQ0007,Fixed Wing B,N665DD,2.3,2983.0,1397.0,0.948,Base C,Operational
+EQ0008,Fixed Wing B,N771AD,2.2,2125.0,974.0,1.0,Base B,Operational
+EQ0009,Helicopter C,N297GD,11.5,13584.0,1085.0,0.854,Base B,Operational
+EQ0010,Helicopter A,N448HE,14.4,14954.0,1185.0,0.499,Base C,Operational

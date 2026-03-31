@@ -1,0 +1,9 @@
+supplier_id,supplier_name,country,reliability_score,base_lead_time_days,lead_time_variability,on_time_delivery_rate,quality_rating,cost_rating,min_order_quantity,active
+SUP0001,Supplier 1,UK,0.859,14,0.089,0.738,0.873,0.939,50,True
+SUP0002,Supplier 2,USA,0.851,21,0.158,0.761,0.801,0.891,10,True
+SUP0003,Supplier 3,Germany,0.833,30,0.163,0.709,0.837,0.915,5,True
+SUP0004,Supplier 4,USA,0.897,21,0.059,0.885,0.938,0.696,5,True
+SUP0005,Supplier 5,Germany,0.786,21,0.282,0.754,0.824,0.669,50,True
+SUP0006,Supplier 6,UK,0.826,14,0.186,0.719,0.855,0.932,1,True
+SUP0007,Supplier 7,France,0.837,45,0.162,0.724,0.911,0.714,25,True
+SUP0008,Supplier 8,Germany,0.831,30,0.24,0.776,0.829,1.0,5,True
